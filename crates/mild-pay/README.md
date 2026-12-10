@@ -1,6 +1,6 @@
 # mild-pay
 
-Payments for Indonesian SaaS, as a Rust library and a small command-line tool.
+Payments for Indonesian apps, as a Rust library and a small command-line tool.
 mild-pay takes online payments through **Midtrans** and **Xendit**, records
 cashier payments (cash, bank transfer, card terminal), refunds, runs
 **subscriptions** with dunning, and keeps an audit trail of every status
@@ -24,8 +24,9 @@ It is built to be hard to get wrong with money:
   stale payments (one process at a time, through a lease).
 - **Your app hears about everything** through `PayHooks`: events are written
   in the same transaction as the change and delivered with retries.
-- **Nothing secret is logged or stored:** keys, signatures and card/account
-  numbers are scrubbed from every error message.
+- **Secrets are scrubbed before logging or storage:** gateway keys,
+  signatures, tokens and card/account numbers are removed from gateway and
+  hook error messages by known patterns and field names.
 
 mild-pay depends on no other module of your app. You plug it in: call its
 functions, mount its webhook router, implement its hooks.

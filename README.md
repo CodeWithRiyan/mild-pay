@@ -1,6 +1,6 @@
 # mild-pay workspace
 
-Payments for Indonesian SaaS: Midtrans and Xendit checkouts, cashier payments,
+Payments for Indonesian apps: Midtrans and Xendit checkouts, cashier payments,
 refunds, subscriptions with dunning, hooks for your app, and an audit trail of
 every status change, on PostgreSQL or SQLite.
 

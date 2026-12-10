@@ -1,4 +1,4 @@
-//! Payments for Indonesian SaaS: **Midtrans** and **Xendit** checkouts,
+//! Payments for Indonesian apps: **Midtrans** and **Xendit** checkouts,
 //! cashier payments (cash, transfer, card terminal), refunds, subscriptions
 //! with dunning, hooks for your app and an audit trail of every status change,
 //! on **PostgreSQL** or **SQLite**. Amounts are whole Rupiah (`i64`).
