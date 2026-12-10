@@ -1,0 +1,50 @@
+[package]
+name = "mild-pay"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+description = "Payments for Indonesian SaaS: Midtrans and Xendit checkouts, cashier payments, refunds, subscriptions and a full audit trail, on PostgreSQL or SQLite"
+readme = "README.md"
+keywords = ["payments", "midtrans", "xendit", "subscription", "indonesia"]
+categories = ["finance", "web-programming"]
+
+[dependencies]
+async-trait = "0.1.92"
+axum = "0.8.9"
+chrono = { version = "0.4.45", features = ["serde"] }
+chrono-tz = { version = "0.10.4", optional = true }
+getrandom = "0.3"
+hmac = "0.13.0"
+reqwest = { version = "0.13.5", features = ["rustls"] }
+sea-orm = { version = "1.1.20", features = ["sqlx-sqlite", "sqlx-postgres", "runtime-tokio-rustls"] }
+sea-orm-migration = "1.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.11.1"
+subtle = "2.6.1"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "signal", "sync", "time"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+utoipa = "6.0.0"
+
+[dev-dependencies]
+insta = "1.49.0"
+proptest = "1.12.0"
+wiremock = "0.6.5"
+
+[features]
+default = ["subscription"]
+# Plans, renewals and dunning (`mild_pay::subscription`); pulls in chrono-tz for local calendars.
+subscription = ["dep:chrono-tz"]
+# For maintainers: builds the live tests against the gateways' sandboxes (tests/live).
+# They still only run with MILD_LIVE_TESTS=1 and sandbox keys in the environment.
+live = []
+
+[[example]]
+name = "subscription"
+required-features = ["subscription"]
+
+[[test]]
+name = "live"
+path = "tests/live/main.rs"
+required-features = ["live"]

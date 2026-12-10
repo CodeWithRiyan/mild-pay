@@ -1,0 +1,14 @@
+{
+  "status_code": "407",
+  "status_message": "Success, transaction is found",
+  "transaction_id": "9aed5972-5b6a-401e-894b-a32c91ed1a3a",
+  "order_id": "PAY-20261121-7F3K8Q",
+  "merchant_id": "G000000000",
+  "gross_amount": "150000.00",
+  "currency": "IDR",
+  "payment_type": "bank_transfer",
+  "transaction_time": "2026-11-21 10:00:00",
+  "transaction_status": "expire",
+  "fraud_status": "accept",
+  "expiry_time": "2026-11-22 10:00:00"
+}

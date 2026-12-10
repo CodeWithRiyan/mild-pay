@@ -1,0 +1,17 @@
+{
+  "id": "rfd-6745b2c3d4e5f60123456789",
+  "payment_request_id": null,
+  "invoice_id": "6745a1b2c3d4e5f601234567",
+  "amount": 50000,
+  "payment_method_type": "VIRTUAL_ACCOUNT",
+  "channel_code": "BCA",
+  "currency": "IDR",
+  "status": "SUCCEEDED",
+  "reason": "OTHERS",
+  "reference_id": "RFD-0123456789ABCDEF",
+  "failure_code": null,
+  "refund_fee_amount": null,
+  "created": "2026-11-21T12:00:00.000Z",
+  "updated": "2026-11-21T12:00:01.000Z",
+  "metadata": { "note": "one item returned" }
+}

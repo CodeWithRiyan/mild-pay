@@ -1,0 +1,7 @@
+/target
+/.dev
+.env
+mild_pay.db
+mild_pay.db-*
+starter.db
+starter.db-*

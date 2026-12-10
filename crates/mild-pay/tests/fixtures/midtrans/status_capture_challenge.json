@@ -1,0 +1,16 @@
+{
+  "status_code": "201",
+  "status_message": "Success, transaction is found",
+  "transaction_id": "0c9e0c5b-2b7e-4c1b-9a55-7c1a7b3f6d21",
+  "order_id": "PAY-20261121-7F3K8Q",
+  "merchant_id": "G000000000",
+  "gross_amount": "150000.00",
+  "currency": "IDR",
+  "payment_type": "credit_card",
+  "transaction_time": "2026-11-21 10:00:00",
+  "transaction_status": "capture",
+  "fraud_status": "challenge",
+  "masked_card": "48111111-1114",
+  "bank": "bni",
+  "card_type": "credit"
+}

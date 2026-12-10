@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "starter"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.91.1"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false

@@ -1,0 +1,22 @@
+{
+  "id": "6745a1b2c3d4e5f601234567",
+  "external_id": "PAY-20261121-7F3K8Q",
+  "user_id": "5f0000000000000000000001",
+  "is_high": false,
+  "payment_method": "BANK_TRANSFER",
+  "status": "PAID",
+  "merchant_name": "mild",
+  "amount": 150000,
+  "paid_amount": 150000,
+  "bank_code": "BCA",
+  "paid_at": "2026-11-21T10:04:12.000Z",
+  "payer_email": "owner@example.test",
+  "description": "Subscription Pro, 1 month",
+  "adjusted_received_amount": 150000,
+  "fees_paid_amount": 0,
+  "updated": "2026-11-21T10:04:12.000Z",
+  "created": "2026-11-21T10:00:00.000Z",
+  "currency": "IDR",
+  "payment_channel": "BCA",
+  "payment_destination": "880812345678"
+}

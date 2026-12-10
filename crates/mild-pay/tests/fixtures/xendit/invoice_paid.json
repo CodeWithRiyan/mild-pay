@@ -1,0 +1,35 @@
+{
+  "id": "6745a1b2c3d4e5f601234567",
+  "external_id": "PAY-20261121-7F3K8Q",
+  "user_id": "5f0000000000000000000001",
+  "status": "PAID",
+  "merchant_name": "mild",
+  "merchant_profile_picture_url": "https://xnd-merchant-logos.s3.amazonaws.com/business/production/mild.png",
+  "amount": 150000,
+  "payer_email": "owner@example.test",
+  "description": "Subscription Pro, 1 month",
+  "expiry_date": "2026-11-21T10:30:00.000Z",
+  "invoice_url": "https://checkout-staging.xendit.co/web/6745a1b2c3d4e5f601234567",
+  "available_banks": [
+    {
+      "bank_code": "BCA",
+      "collection_type": "POOL",
+      "transfer_amount": 150000,
+      "bank_branch": "Virtual Account",
+      "account_holder_name": "MILD",
+      "identity_amount": 0
+    }
+  ],
+  "should_exclude_credit_card": false,
+  "should_send_email": false,
+  "success_redirect_url": "https://mild.test/paid",
+  "failure_redirect_url": "https://mild.test/failed",
+  "created": "2026-11-21T10:00:00.000Z",
+  "updated": "2026-11-21T10:04:12.000Z",
+  "currency": "IDR",
+  "paid_amount": 150000,
+  "paid_at": "2026-11-21T10:04:12.000Z",
+  "payment_method": "BANK_TRANSFER",
+  "bank_code": "BCA",
+  "payment_channel": "BCA"
+}

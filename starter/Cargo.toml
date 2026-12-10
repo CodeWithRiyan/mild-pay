@@ -1,0 +1,27 @@
+[package]
+name = "starter"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+description = "A small demo shop on mild-pay with a fake gateway"
+publish = false
+
+[dependencies]
+async-trait = "0.1.92"
+axum = "0.8.9"
+chrono = "0.4.45"
+chrono-tz = "0.10.4"
+getrandom = "0.3"
+hmac = "0.13"
+mild-pay = { version = "0.1.0", path = "../crates/mild-pay" }
+reqwest = "0.13.5"
+sea-orm = { version = "1.1.20", features = ["sqlx-sqlite", "runtime-tokio-rustls"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.11"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "signal", "time"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+
+[dev-dependencies]
+reqwest = { version = "0.13.5", features = ["form"] }
