@@ -330,4 +330,5 @@ cargo run -p mild-pay --example hooks          # a failing hook retried, deliver
 
 ## License
 
-Not chosen yet.
+Licensed under either of the Apache License, Version 2.0 (`LICENSE-APACHE`)
+or the MIT license (`LICENSE-MIT`), at your option.
